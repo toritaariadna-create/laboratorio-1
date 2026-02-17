@@ -1,0 +1,76 @@
+Práctica 1
+No lleva comandos.
+
+Práctica 2 – comandos utilizados
+
+ip a
+
+sudo nmtui
+
+nmcli con show
+
+sudo nmcli con mod "enp0s3" ipv4.method auto
+
+sudo nmcli con up "enp0s3"
+
+sudo nmcli con mod "enp0s3" ipv4.addresses 192.168.1.50/24
+
+sudo nmcli con mod "enp0s3" ipv4.gateway 192.168.1.1
+
+sudo nmcli con mod "enp0s3" ipv4.dns "8.8.8.8 8.8.4.4"
+
+sudo nmcli con mod "enp0s3" ipv4.method manual
+
+sudo nmcli con up "enp0s3"
+
+sudo nano /etc/resolv.conf
+
+cat /etc/resolv.conf
+
+ping google.com
+
+Prática 3 - comandos utilizados
+
+sudo useradd ariadna
+
+sudo passwd ariadna
+
+sudo usermod -aG wheel ariadna
+
+id ariadna
+
+groups ariadna
+
+sudo groupadd guest
+
+sudo useradd invitado
+
+sudo passwd invitado
+
+sudo usermod -aG guest invitado
+
+sudo userdel invitado
+
+Práctica 4 - comandos utilizados
+
+mkdir materia
+
+cd materia
+
+touch estudiante.txt
+
+vi estudiante.txt
+
+chmod 700 estudiante.txt
+
+chmod 070 estudiante.txt
+
+ls -l
+
+cd ..
+
+mkdir materia2
+
+cp materia/estudiante.txt materia2/
+
+rm -r materia
